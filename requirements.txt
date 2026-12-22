@@ -20,7 +20,7 @@ locket==1.0.0
 lttb==0.3.1
 MarkupSafe==2.1.2
 matplotlib==3.5.3
-msgpack==1.0.4
+msgpack==1.2.3
 numba==0.56.4
 numpy==1.21.6
 packaging==23.0
