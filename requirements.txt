@@ -55,4 +55,4 @@ tzdata==2022.7
 tzlocal==4.2
 urllib3==1.26.14
 zict==2.2.0
-zipp==3.13.0
+zipp==3.19.1
